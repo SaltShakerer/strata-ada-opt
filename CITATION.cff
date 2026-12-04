@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "Ada SM89 Memory-Hierarchy, Shared-Prefix, and Selective SWA KV Optimizations for Looped MoE LLM Inference (Inkling-2-Mini on 16 GiB GDDR6)"
+message: "If you use these patches, benchmark datasets, or ablation findings, please cite this artifact."
+type: software
+authors:
+  - family-names: Inocencio
+    given-names: Lorenzo
+    alias: SaltShakerer
+version: "2.0.0"
+date-released: "2026-12-03"
+license: MIT
+keywords:
+  - CUDA
+  - sm_89
+  - LLM inference
+  - Mixture of Experts
+  - Looped Transformer
+  - KV cache compression
+  - Sliding Window Attention
+  - ablation study
+references:
+  - type: software
+    title: "Strata Inference Engine (commit 03bb4f4)"
+    authors:
+      - alias: Niko1221
+    repository-code: "https://github.com/Niko1221/Strata"
+    commit: "03bb4f4"
+  - type: software
+    title: "ninfer-all (LoopCD-Hidden reference implementation)"
+    authors:
+      - alias: iamwavecut
+    repository-code: "https://github.com/iamwavecut/ninfer-all"

@@ -1,0 +1,39 @@
+{
+  "title": "Ada SM89 Memory-Hierarchy, Shared-Prefix, and Selective SWA KV Optimizations for Looped MoE LLM Inference (Inkling-2-Mini on 16 GiB GDDR6)",
+  "upload_type": "software",
+  "version": "2.0.0",
+  "publication_date": "2026-12-03",
+  "license": "MIT",
+  "access_right": "open",
+  "description": "Reproducible CUDA/C++ patches (anchored to Niko1221/Strata@03bb4f4), raw HTTP and micro-benchmark JSON datasets, hardware telemetry CSVs, 10-layer core sliding-window-attention KLD sensitivity sweeps, and negative ablation records for Inkling-2-Mini SQ-10 inference on an NVIDIA RTX 4090 Laptop GPU (sm_89, 16 GiB).",
+  "creators": [
+    {
+      "name": "Inocencio, Lorenzo",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "keywords": [
+    "CUDA",
+    "LLM inference",
+    "Mixture of Experts",
+    "Looped Transformer",
+    "KV cache compression",
+    "Sliding Window Attention",
+    "Ada Lovelace",
+    "sm_89",
+    "ablation study"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Niko1221/Strata/commit/03bb4f4",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/iamwavecut/ninfer-all",
+      "relation": "references",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "Research artifact provided as-is for reproducibility and citation. Substantial modification of upstream Niko1221/Strata@03bb4f4 (MIT); includes LoopCD-Hidden ported from iamwavecut/ninfer-all. Built with documented multi-agent AI engineering assistance under author architectural and experimental direction."
+}

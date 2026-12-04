@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.exe
+*.dll
+*.obj
+*.pdb
+*.strata
+*.gguf
+*.safetensors
+.DS_Store
+Thumbs.db
