@@ -1,0 +1,268 @@
+{
+  "tag": "p5_bonsai_fleet_k3",
+  "model": "C:\\NInfer\\models\\bonsai25_27b_vl_mtp_q4q5.ninfer",
+  "model_size_gb": 6.869,
+  "parallel": 8,
+  "workers": 8,
+  "max_context": 8192,
+  "kv": "rk4v4-e8",
+  "timestamp": "2026-12-02T18:05:43",
+  "startup_s": 5.19,
+  "suites": {
+    "bonsai_ab": {
+      "final_ab": {
+        "tasks": 24,
+        "ok": 24,
+        "errors": 0,
+        "error_samples": [],
+        "reliability": 1.0,
+        "validated": 22,
+        "valid_rate": 0.9167,
+        "wall_s": 5.387,
+        "tasks_per_min": 267.3,
+        "validated_tasks_per_min": 245.03,
+        "tokens": 1269,
+        "aggregate_tok_s": 235.56,
+        "prompt_tokens_total": 590,
+        "cached_tokens_total": 0,
+        "cache_reuse_pct": 0.0,
+        "p50_latency_s": 1.086,
+        "p95_latency_s": 3.818,
+        "max_latency_s": 4.237,
+        "med_prompt_ms": 136.9,
+        "draft_acceptance": 0.5483,
+        "domain_stats": {
+          "code": {
+            "total": 3,
+            "valid": 3
+          },
+          "json": {
+            "total": 4,
+            "valid": 4
+          },
+          "csv": {
+            "total": 3,
+            "valid": 1
+          },
+          "code_any": {
+            "total": 2,
+            "valid": 2
+          },
+          "text": {
+            "total": 12,
+            "valid": 12
+          }
+        },
+        "fail_reasons": {
+          "bad_fmt": 2
+        }
+      },
+      "holdout_struct": {
+        "tasks": 24,
+        "ok": 24,
+        "errors": 0,
+        "error_samples": [],
+        "reliability": 1.0,
+        "validated": 22,
+        "valid_rate": 0.9167,
+        "wall_s": 4.355,
+        "tasks_per_min": 330.62,
+        "validated_tasks_per_min": 303.07,
+        "tokens": 956,
+        "aggregate_tok_s": 219.49,
+        "prompt_tokens_total": 851,
+        "cached_tokens_total": 0,
+        "cache_reuse_pct": 0.0,
+        "p50_latency_s": 1.31,
+        "p95_latency_s": 1.922,
+        "max_latency_s": 2.191,
+        "med_prompt_ms": 114.0,
+        "draft_acceptance": 0.8288,
+        "domain_stats": {
+          "json": {
+            "total": 8,
+            "valid": 8
+          },
+          "code": {
+            "total": 8,
+            "valid": 6
+          },
+          "csv": {
+            "total": 6,
+            "valid": 6
+          },
+          "text": {
+            "total": 2,
+            "valid": 2
+          }
+        },
+        "fail_reasons": {
+          "bad_fmt": 2
+        }
+      }
+    },
+    "worker_fleet": {
+      "tasks": 32,
+      "ok": 32,
+      "errors": 0,
+      "error_samples": [],
+      "reliability": 1.0,
+      "validated": 25,
+      "valid_rate": 0.7812,
+      "wall_s": 54.808,
+      "tasks_per_min": 35.03,
+      "validated_tasks_per_min": 27.37,
+      "tokens": 10952,
+      "aggregate_tok_s": 199.82,
+      "prompt_tokens_total": 75352,
+      "cached_tokens_total": 0,
+      "cache_reuse_pct": 0.0,
+      "p50_latency_s": 13.094,
+      "p95_latency_s": 19.391,
+      "max_latency_s": 23.599,
+      "med_prompt_ms": 1085.0,
+      "draft_acceptance": 0.6459,
+      "domain_stats": {
+        "coding": {
+          "total": 10,
+          "valid": 10
+        },
+        "anim3d": {
+          "total": 11,
+          "valid": 4
+        },
+        "roblox": {
+          "total": 11,
+          "valid": 11
+        }
+      },
+      "fail_reasons": {
+        "missing:keyframe_insert": 3,
+        "3d_exec_fail:TypeError:object of type 'NoneType' has no len()": 1,
+        "bpy_syntax:'(' was never closed": 1,
+        "3d_exec_fail:AssertionError:": 1,
+        "js_unbalanced_braces": 1
+      },
+      "prime_prompt_ms": 909.3,
+      "prime_prompt_tokens": 2301
+    },
+    "worker_fleet_lean": {
+      "tasks": 32,
+      "ok": 32,
+      "errors": 0,
+      "error_samples": [],
+      "reliability": 1.0,
+      "validated": 24,
+      "valid_rate": 0.75,
+      "wall_s": 27.344,
+      "tasks_per_min": 70.22,
+      "validated_tasks_per_min": 52.66,
+      "tokens": 9978,
+      "aggregate_tok_s": 364.9,
+      "prompt_tokens_total": 4152,
+      "cached_tokens_total": 0,
+      "cache_reuse_pct": 0.0,
+      "p50_latency_s": 6.446,
+      "p95_latency_s": 13.029,
+      "max_latency_s": 14.141,
+      "med_prompt_ms": 258.7,
+      "draft_acceptance": 0.5903,
+      "domain_stats": {
+        "coding": {
+          "total": 10,
+          "valid": 10
+        },
+        "anim3d": {
+          "total": 11,
+          "valid": 4
+        },
+        "roblox": {
+          "total": 11,
+          "valid": 10
+        }
+      },
+      "fail_reasons": {
+        "bpy_syntax:expected an indented block after 'elif' statement on line 50": 1,
+        "3d_exec_fail:SyntaxError:'(' was never closed (<unknown>, line 50)": 1,
+        "missing:keyframe_insert": 2,
+        "bpy_syntax:'(' was never closed": 1,
+        "bpy_syntax:invalid syntax": 1,
+        "js_unbalanced_braces": 1,
+        "missing:RemoteEvent": 1
+      },
+      "prime_prompt_ms": 100.8,
+      "prime_prompt_tokens": 76
+    },
+    "saturated": {
+      "tasks": 8,
+      "ok": 8,
+      "errors": 0,
+      "error_samples": [],
+      "reliability": 1.0,
+      "validated": 8,
+      "valid_rate": 1.0,
+      "wall_s": 5.612,
+      "tasks_per_min": 85.53,
+      "validated_tasks_per_min": 85.53,
+      "tokens": 2048,
+      "aggregate_tok_s": 364.91,
+      "prompt_tokens_total": 374,
+      "cached_tokens_total": 0,
+      "cache_reuse_pct": 0.0,
+      "p50_latency_s": 5.396,
+      "p95_latency_s": 5.592,
+      "max_latency_s": 5.612,
+      "med_prompt_ms": 106.6,
+      "draft_acceptance": 0.5308,
+      "domain_stats": {
+        "saturated": {
+          "total": 8,
+          "valid": 8
+        }
+      },
+      "fail_reasons": {}
+    },
+    "context_stress": {
+      "tasks": 8,
+      "ok": 0,
+      "errors": 8,
+      "error_samples": [
+        "HTTP Error 400: Bad Request",
+        "HTTP Error 400: Bad Request",
+        "HTTP Error 400: Bad Request"
+      ],
+      "reliability": 0.0,
+      "validated": 0,
+      "valid_rate": 0.0,
+      "wall_s": 0.028,
+      "tasks_per_min": 0.0,
+      "validated_tasks_per_min": 0.0,
+      "tokens": 0,
+      "aggregate_tok_s": 0.0,
+      "prompt_tokens_total": 0,
+      "cached_tokens_total": 0,
+      "cache_reuse_pct": 0.0,
+      "p50_latency_s": 0.0,
+      "p95_latency_s": 0.0,
+      "max_latency_s": 0.0,
+      "med_prompt_ms": 0.0,
+      "draft_acceptance": 0.0,
+      "domain_stats": {},
+      "fail_reasons": {}
+    }
+  },
+  "status": "ok",
+  "gpu": {
+    "n_samples": 183,
+    "vram_peak_mib": 11332.0,
+    "vram_med_mib": 11330.0,
+    "vram_min_free_mib": 4717.0,
+    "gpu_util_med_pct": 100.0,
+    "gpu_util_max_pct": 100.0,
+    "sm_med_mhz": 1860.0,
+    "sm_min_mhz": 1710.0,
+    "power_max_w": 176.1,
+    "power_med_w": 174.2,
+    "temp_max_c": 74.0
+  }
+}

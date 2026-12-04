@@ -1,0 +1,57 @@
+[
+  {
+    "mask": "0x000",
+    "desc": "last-full alone",
+    "rc": 0,
+    "mean_kld": 0.703317,
+    "top1_pct": 78.91,
+    "ppl": 21.747,
+    "ref_ppl": 15.333,
+    "dnll": 0.34945,
+    "swa_line": "glob=4/8 (mode=last-full, local=0, loc_vram=0.0 MiB), swa=40/40 (mask=0x000, saved_swa=0.0 MiB)"
+  },
+  {
+    "mask": "0x05a",
+    "desc": "4 lowest-KLD [L7,L9,L10,L13]",
+    "rc": 0,
+    "mean_kld": 0.669819,
+    "top1_pct": 78.12,
+    "ppl": 22.323,
+    "ref_ppl": 15.333,
+    "dnll": 0.3756,
+    "swa_line": "glob=4/8 (mode=last-full, local=0, loc_vram=0.0 MiB), swa=32/40 (mask=0x05a, saved_swa=37.5 MiB)"
+  },
+  {
+    "mask": "0x07e",
+    "desc": "6 lowest-dNLL [L7,L8,L9,L10,L12,L13]",
+    "rc": 0,
+    "mean_kld": 0.696656,
+    "top1_pct": 76.95,
+    "ppl": 24.055,
+    "ref_ppl": 15.333,
+    "dnll": 0.45034,
+    "swa_line": "glob=4/8 (mode=last-full, local=0, loc_vram=0.0 MiB), swa=28/40 (mask=0x07e, saved_swa=56.2 MiB)"
+  },
+  {
+    "mask": "0x07f",
+    "desc": "7 safe [L6,L7,L8,L9,L10,L12,L13]",
+    "rc": 0,
+    "mean_kld": 0.609172,
+    "top1_pct": 76.17,
+    "ppl": 21.5,
+    "ref_ppl": 15.333,
+    "dnll": 0.33803,
+    "swa_line": "glob=4/8 (mode=last-full, local=0, loc_vram=0.0 MiB), swa=26/40 (mask=0x07f, saved_swa=65.6 MiB)"
+  },
+  {
+    "mask": "0x3ff",
+    "desc": "all 10 core SWA (last-all)",
+    "rc": 0,
+    "mean_kld": 0.942838,
+    "top1_pct": 67.97,
+    "ppl": 12.446,
+    "ref_ppl": 15.333,
+    "dnll": -0.20862,
+    "swa_line": "glob=4/8 (mode=last-full, local=0, loc_vram=0.0 MiB), swa=20/40 (mask=0x3ff, saved_swa=93.8 MiB)"
+  }
+]
