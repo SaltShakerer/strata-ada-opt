@@ -2,6 +2,7 @@
 
 > **Release Status:** **Archived Research & Engineering Artifact** — Published as-is for technical reference, reproducibility, and academic/portfolio citation. This is not an actively supported consumer product and carries no ongoing support or maintenance commitments.  
 > **Classification:** Substantial Modification / Extension of Upstream Software ([`Niko1221/Strata@03bb4f4`](https://github.com/Niko1221/Strata/commit/03bb4f4), MIT) + Original Evaluation & Hardware Telemetry Suite  
+> **Research Program:** Companion repository to [`SaltShakerer/strata-ada-opt-qwen4`](https://github.com/SaltShakerer/strata-ada-opt-qwen4) (Qwen4-35B-A3B `sm_89` optimization record, verified MTP patch, and ablation study anchored to `Niko1221/Strata@119f81f`) — part of the same broader Strata Ada (`sm_89`) inference optimization research program (standalone Git histories).  
 > **Author:** Lorenzo Inocencio (`SaltShakerer`)  
 > **Hardware Platform:** NVIDIA GeForce RTX 4090 Laptop GPU (`sm_89`, 76 SMs, 64 MiB L2, 16 GiB GDDR6 256-bit, 175 W TDP)
 
@@ -42,6 +43,10 @@ All engine modifications are anchored byte-for-byte against upstream commit **`N
    git apply /path/to/patches/strata_ada_sm89_opt_v2.patch
    ```
 3. **Environment variables for portable launchers/scripts:** Set `STRATA_ROOT` to your local Strata directory (defaults to `~/Documents/Strata`) and `VS2022_ROOT` to your MSVC 2022 installation before running `benchmarks/cuda/build_ink.bat` or `launch/*.ps1`.
+
+## Companion Repository
+
+- **[`SaltShakerer/strata-ada-opt-qwen4`](https://github.com/SaltShakerer/strata-ada-opt-qwen4)** — Companion Ada (`sm_89`) optimization study for **Qwen4-35B-A3B** anchored to `Niko1221/Strata@119f81f` (`v0.2.26`), including the verified MTP drafter residency patch (`0001-eta-mtp-drop-trunk-copies.patch`), quality/perplexity gates, long-context/fleet scaling, and negative-results catalogue. Both repositories are standalone artifacts in the same broader Strata Ada optimization research program.
 
 ## Documentation & Governance
 - [REPORT.md](REPORT.md) — Full microarchitectural methodology, hardware telemetry (`560.08 GB/s` sustained GDDR6 read at `P0 / 10004 MHz`), 10-layer core SWA `--kld-eval` sensitivity discovery (`L14–L16` vs. `0x07e`), and all explicitly rejected ablations.
