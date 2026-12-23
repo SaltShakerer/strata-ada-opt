@@ -1,3 +1,14 @@
+> **Archived & Consolidated into AdaStack (`SaltShakerer/adabackend`)**
+>
+> This repository has been superseded by the canonical **AdaStack** repository:
+> **[https://github.com/SaltShakerer/adabackend](https://github.com/SaltShakerer/adabackend)**
+>
+> All contents, raw benchmark evidence, patches, and verification scripts from this campaign are preserved under:
+> [`research/campaigns/inkling2-ada-opt/`](https://github.com/SaltShakerer/adabackend/tree/master/research/campaigns/inkling2-ada-opt)
+>
+> This repository remains archived in read-only form to preserve its original commit history and citations.
+
+---
 # Inkling-2-Mini Ada (`sm_89`) CUDA Optimization Campaign (`ada-opt` & `ada-opt-v2`)
 
 > **Release Status:** **Archived Research & Engineering Artifact** — Published as-is for technical reference, reproducibility, and academic/portfolio citation. This is not an actively supported consumer product and carries no ongoing support or maintenance commitments.  
